@@ -1,0 +1,365 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>bundleid</key>
+	<string>com.getaktar.alfred</string>
+	<key>category</key>
+	<string>Productivity</string>
+	<key>connections</key>
+	<dict>
+		<key>D1A0F7C2-0001-4A6B-9D10-AA0000000001</key>
+		<array>
+			<dict>
+				<key>destinationuid</key>
+				<string>D1A0F7C2-0002-4A6B-9D10-AA0000000002</string>
+				<key>modifiers</key>
+				<integer>0</integer>
+				<key>modifiersubtext</key>
+				<string></string>
+				<key>vitoclose</key>
+				<false/>
+			</dict>
+			<dict>
+				<key>destinationuid</key>
+				<string>D1A0F7C2-0005-4A6B-9D10-AA0000000005</string>
+				<key>modifiers</key>
+				<integer>1048576</integer>
+				<key>modifiersubtext</key>
+				<string>Open the link</string>
+				<key>vitoclose</key>
+				<false/>
+			</dict>
+		</array>
+		<key>D1A0F7C2-0002-4A6B-9D10-AA0000000002</key>
+		<array>
+			<dict>
+				<key>destinationuid</key>
+				<string>D1A0F7C2-0004-4A6B-9D10-AA0000000004</string>
+				<key>modifiers</key>
+				<integer>0</integer>
+				<key>modifiersubtext</key>
+				<string></string>
+				<key>vitoclose</key>
+				<false/>
+			</dict>
+		</array>
+		<key>D1A0F7C2-0006-4A6B-9D10-AA0000000006</key>
+		<array>
+			<dict>
+				<key>destinationuid</key>
+				<string>D1A0F7C2-0002-4A6B-9D10-AA0000000002</string>
+				<key>modifiers</key>
+				<integer>0</integer>
+				<key>modifiersubtext</key>
+				<string></string>
+				<key>vitoclose</key>
+				<false/>
+			</dict>
+		</array>
+		<key>D1A0F7C2-0007-4A6B-9D10-AA0000000007</key>
+		<array>
+			<dict>
+				<key>destinationuid</key>
+				<string>D1A0F7C2-0002-4A6B-9D10-AA0000000002</string>
+				<key>modifiers</key>
+				<integer>0</integer>
+				<key>modifiersubtext</key>
+				<string></string>
+				<key>vitoclose</key>
+				<false/>
+			</dict>
+		</array>
+	</dict>
+	<key>createdby</key>
+	<string>Aktar</string>
+	<key>description</key>
+	<string>Upload the clipboard or files to your own S3, Cloudflare R2 or Backblaze B2 bucket, and search your uploads</string>
+	<key>name</key>
+	<string>Aktar</string>
+	<key>objects</key>
+	<array>
+		<dict>
+			<key>config</key>
+			<dict>
+				<key>alfredfiltersresults</key>
+				<false/>
+				<key>alfredfiltersresultsmatchmode</key>
+				<integer>0</integer>
+				<key>argumenttrimmode</key>
+				<integer>0</integer>
+				<key>argumenttype</key>
+				<integer>1</integer>
+				<key>escaping</key>
+				<integer>0</integer>
+				<key>keyword</key>
+				<string>{var:keyword}</string>
+				<key>queuedelaycustom</key>
+				<integer>3</integer>
+				<key>queuedelayimmediatelyinitially</key>
+				<true/>
+				<key>queuedelaymode</key>
+				<integer>0</integer>
+				<key>queuemode</key>
+				<integer>1</integer>
+				<key>runningsubtext</key>
+				<string>Asking Aktar…</string>
+				<key>script</key>
+				<string></string>
+				<key>scriptargtype</key>
+				<integer>1</integer>
+				<key>scriptfile</key>
+				<string>src/history.js</string>
+				<key>subtext</key>
+				<string>Upload the clipboard, or search your uploads</string>
+				<key>title</key>
+				<string>Aktar</string>
+				<key>type</key>
+				<integer>8</integer>
+				<key>withspace</key>
+				<true/>
+			</dict>
+			<key>type</key>
+			<string>alfred.workflow.input.scriptfilter</string>
+			<key>uid</key>
+			<string>D1A0F7C2-0001-4A6B-9D10-AA0000000001</string>
+			<key>version</key>
+			<integer>3</integer>
+		</dict>
+		<dict>
+			<key>config</key>
+			<dict>
+				<key>concurrently</key>
+				<false/>
+				<key>escaping</key>
+				<integer>0</integer>
+				<key>script</key>
+				<string></string>
+				<key>scriptargtype</key>
+				<integer>1</integer>
+				<key>scriptfile</key>
+				<string>src/upload.sh</string>
+				<key>type</key>
+				<integer>8</integer>
+			</dict>
+			<key>type</key>
+			<string>alfred.workflow.action.script</string>
+			<key>uid</key>
+			<string>D1A0F7C2-0002-4A6B-9D10-AA0000000002</string>
+			<key>version</key>
+			<integer>2</integer>
+		</dict>
+		<dict>
+			<key>config</key>
+			<dict>
+				<key>lastpathcomponent</key>
+				<false/>
+				<key>onlyshowifquerypopulated</key>
+				<true/>
+				<key>removeextension</key>
+				<false/>
+				<key>text</key>
+				<string>{query}</string>
+				<key>title</key>
+				<string>Aktar</string>
+			</dict>
+			<key>type</key>
+			<string>alfred.workflow.output.notification</string>
+			<key>uid</key>
+			<string>D1A0F7C2-0004-4A6B-9D10-AA0000000004</string>
+			<key>version</key>
+			<integer>1</integer>
+		</dict>
+		<dict>
+			<key>config</key>
+			<dict>
+				<key>browser</key>
+				<string></string>
+				<key>spaces</key>
+				<string></string>
+				<key>url</key>
+				<string>{query}</string>
+			</dict>
+			<key>type</key>
+			<string>alfred.workflow.action.openurl</string>
+			<key>uid</key>
+			<string>D1A0F7C2-0005-4A6B-9D10-AA0000000005</string>
+			<key>version</key>
+			<integer>1</integer>
+		</dict>
+		<dict>
+			<key>config</key>
+			<dict>
+				<key>acceptsfiles</key>
+				<true/>
+				<key>acceptsmulti</key>
+				<integer>1</integer>
+				<key>filetypes</key>
+				<array/>
+				<key>name</key>
+				<string>Upload with Aktar</string>
+			</dict>
+			<key>type</key>
+			<string>alfred.workflow.trigger.action</string>
+			<key>uid</key>
+			<string>D1A0F7C2-0006-4A6B-9D10-AA0000000006</string>
+			<key>version</key>
+			<integer>1</integer>
+		</dict>
+		<dict>
+			<key>config</key>
+			<dict>
+				<key>action</key>
+				<integer>0</integer>
+				<key>argument</key>
+				<integer>1</integer>
+				<key>focusedappvariable</key>
+				<false/>
+				<key>focusedappvariablename</key>
+				<string></string>
+				<key>hotkey</key>
+				<integer>0</integer>
+				<key>hotmod</key>
+				<integer>0</integer>
+				<key>leftcursor</key>
+				<false/>
+				<key>modsmode</key>
+				<integer>0</integer>
+				<key>relatedAppsMode</key>
+				<integer>0</integer>
+			</dict>
+			<key>type</key>
+			<string>alfred.workflow.trigger.hotkey</string>
+			<key>uid</key>
+			<string>D1A0F7C2-0007-4A6B-9D10-AA0000000007</string>
+			<key>version</key>
+			<integer>2</integer>
+		</dict>
+	</array>
+	<key>readme</key>
+	<string># Aktar for Alfred
+
+Upload the clipboard or files to **your own** S3, Cloudflare R2, Backblaze B2, DigitalOcean Spaces or MinIO bucket from [Alfred](https://www.alfredapp.com), and find any link you uploaded before. It works through the [Aktar](https://getaktar.com) app and its `aktar` command, so your storage keys stay in Aktar.
+
+## What it does
+
+- **`aktar`** shows **Upload Clipboard** first: the file, image or text on the clipboard goes to your bucket and the link is copied.
+- **`aktar &lt;words&gt;`** searches your recent uploads. Enter copies the link (the short link if there is one), ⌘Enter opens it, ⌘Y previews it.
+- **Upload with Aktar** in Alfred's file actions uploads the selected files and copies their links.
+- A **hotkey** (none set by default) uploads the files selected in Finder.
+
+## Setup
+
+1. Install [Aktar for Mac](https://getaktar.com) (0.18 or later) and add a destination.
+2. In Aktar, open **Settings › Integrations**, turn on **Allow local connections** and copy the token.
+3. Install the command and connect it: `brew install getaktar/tap/aktar-cli` (or `npm install -g @getaktar/cli`), then `aktar login`.
+4. Open `Aktar.alfredworkflow`. In the workflow's **Configure Workflow** you can change the keyword or point it at the `aktar` command if it isn't in `/opt/homebrew/bin`, `/usr/local/bin` or your PATH.
+
+Workflows need Alfred's Powerpack.
+
+## Privacy
+
+The workflow only runs the `aktar` command, which talks to the Aktar app on this Mac (127.0.0.1). It sends nothing anywhere else, has no analytics and doesn't update itself.
+
+## Development
+
+`python3 build.py` writes `info.plist` and `dist/Aktar.alfredworkflow`. The scripts are in `src/`: `history.js` is the Script Filter, `upload.sh` uploads, copies the links and returns the notification text, `aktar-path.sh` finds the command.
+</string>
+	<key>uidata</key>
+	<dict>
+		<key>D1A0F7C2-0001-4A6B-9D10-AA0000000001</key>
+		<dict>
+			<key>xpos</key>
+			<integer>40</integer>
+			<key>ypos</key>
+			<integer>40</integer>
+		</dict>
+		<key>D1A0F7C2-0002-4A6B-9D10-AA0000000002</key>
+		<dict>
+			<key>xpos</key>
+			<integer>300</integer>
+			<key>ypos</key>
+			<integer>160</integer>
+		</dict>
+		<key>D1A0F7C2-0004-4A6B-9D10-AA0000000004</key>
+		<dict>
+			<key>xpos</key>
+			<integer>520</integer>
+			<key>ypos</key>
+			<integer>160</integer>
+		</dict>
+		<key>D1A0F7C2-0005-4A6B-9D10-AA0000000005</key>
+		<dict>
+			<key>xpos</key>
+			<integer>300</integer>
+			<key>ypos</key>
+			<integer>20</integer>
+		</dict>
+		<key>D1A0F7C2-0006-4A6B-9D10-AA0000000006</key>
+		<dict>
+			<key>xpos</key>
+			<integer>40</integer>
+			<key>ypos</key>
+			<integer>200</integer>
+		</dict>
+		<key>D1A0F7C2-0007-4A6B-9D10-AA0000000007</key>
+		<dict>
+			<key>xpos</key>
+			<integer>40</integer>
+			<key>ypos</key>
+			<integer>340</integer>
+		</dict>
+	</dict>
+	<key>userconfigurationconfig</key>
+	<array>
+		<dict>
+			<key>config</key>
+			<dict>
+				<key>default</key>
+				<string>aktar</string>
+				<key>placeholder</key>
+				<string>aktar</string>
+				<key>required</key>
+				<true/>
+				<key>trim</key>
+				<true/>
+			</dict>
+			<key>description</key>
+			<string>Type this in Alfred to upload the clipboard or search your uploads.</string>
+			<key>label</key>
+			<string>Keyword</string>
+			<key>type</key>
+			<string>textfield</string>
+			<key>variable</key>
+			<string>keyword</string>
+		</dict>
+		<dict>
+			<key>config</key>
+			<dict>
+				<key>default</key>
+				<string></string>
+				<key>placeholder</key>
+				<string>/opt/homebrew/bin/aktar</string>
+				<key>required</key>
+				<false/>
+				<key>trim</key>
+				<true/>
+			</dict>
+			<key>description</key>
+			<string>Leave empty to find it in /opt/homebrew/bin, /usr/local/bin or your PATH.</string>
+			<key>label</key>
+			<string>aktar command</string>
+			<key>type</key>
+			<string>textfield</string>
+			<key>variable</key>
+			<string>aktar_path</string>
+		</dict>
+	</array>
+	<key>variablesdontexport</key>
+	<array/>
+	<key>version</key>
+	<string>0.1.0</string>
+	<key>webaddress</key>
+	<string>https://getaktar.com</string>
+</dict>
+</plist>
